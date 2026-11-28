@@ -1,0 +1,229 @@
+{
+  "pbtResults": {
+    "7.1 Write property test: decode-never-throws (Property 1)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795881015384
+    },
+    "7.2 Write property test: round-trip fidelity (Property 2)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795881016830
+    },
+    "7.3 Write property test: deleted-row preservation (Property 3)": {
+      "status": "passed",
+      "lastRunTimestamp": 1795881056818
+    }
+  },
+  "executionHistory": {
+    "0. Set up minimal project skeleton": [
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795879637649
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795879643583
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880095730
+      }
+    ],
+    "1. Create core types and FormatPlugin interface": [
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795879639238
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880099122
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880158521
+      }
+    ],
+    "2. Implement plugin registry": [
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795879639299
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880162509
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880209875
+      }
+    ],
+    "3. Implement DBF decoder (`src/formats/dbf.ts` — detect + decode only)": [
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795879639354
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880214509
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880304204
+      }
+    ],
+    "4. Add CSV and XLSX encoders to the DBF plugin": [
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795879639392
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880307585
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880439488
+      }
+    ],
+    "5. Register the DBF plugin and wire entry point": [
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795879639426
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880442932
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880516488
+      }
+    ],
+    "6. Write unit tests for DBF decoding (`src/formats/dbf.test.ts`)": [
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795879639459
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880520619
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880615793
+      }
+    ],
+    "7.1 Write property test: decode-never-throws (Property 1)": [
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795879639491
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880619904
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795881080275
+      }
+    ],
+    "7.2 Write property test: round-trip fidelity (Property 2)": [
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795879639550
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880623319
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795881091823
+      }
+    ],
+    "7.3 Write property test: deleted-row preservation (Property 3)": [
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795879639586
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880627177
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795881092003
+      }
+    ],
+    "7.4 Write property test: registry byte-only selection (Property 6)": [
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795879639623
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795880630578
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795881092131
+      }
+    ],
+    "8. Final checkpoint": [
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795879639660
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795881098958
+      },
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795881105554
+      }
+    ],
+    "7. Write fast-check property-based tests (`src/formats/dbf.test.ts` and `src/core/registry.test.ts`)": [
+      {
+        "executionId": "782b2221-f26e-45b2-a3b6-a80853e1ba30",
+        "chatSessionId": "sess_92181197-432a-43b1-b2d7-14191a667e87",
+        "timestamp": 1795881092190
+      }
+    ]
+  }
+}
